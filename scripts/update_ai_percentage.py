@@ -67,33 +67,27 @@ def fetch_stats():
     return data
 
 
+
 # ============================================================
 # CALCULATE AI CODING PERCENTAGE
 # ============================================================
 
 def calculate_percentage(data):
-    ai_lines = data.get("ai_line_changes_total")
+    categories = data.get("categories", [])
 
-    if ai_lines is None:
-        ai_lines = (
-            data.get("ai_additions", 0)
-            + data.get("ai_deletions", 0)
-        )
-
-    human_lines = (
-        data.get("human_additions", 0)
-        + data.get("human_deletions", 0)
+    ai_category = next(
+        (
+            category
+            for category in categories
+            if category.get("name", "").strip().lower() == "ai coding"
+        ),
+        None,
     )
 
-    total_lines = ai_lines + human_lines
+    if ai_category is None:
+        raise ValueError("AI Coding category not found in WakaTime stats")
 
-    percentage = (
-        ai_lines / total_lines * 100
-        if total_lines > 0
-        else 0.0
-    )
-
-    return round(percentage, 2)
+    return round(float(ai_category["percent"]), 2)
 
 
 # ============================================================
