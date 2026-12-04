@@ -22,7 +22,7 @@
           fill="none"
           stroke="#3985d6"
           stroke-width="13"
-          stroke-dasharray="15.11 408.41"
+          stroke-dasharray="19.48 408.41"
           stroke-linecap="round"
           transform="rotate(-90 200 119)"/>
 
@@ -32,7 +32,7 @@
         font-size="30"
         font-weight="700"
         fill="#24292f">
-    3.70%
+    4.77%
   </text>
 
   <text x="200" y="145"
