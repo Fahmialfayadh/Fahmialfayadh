@@ -107,7 +107,7 @@ class FahmiAlfayadh(nn.Module):
 
 <p align="center">
   <img
-    src="./Assets/ai-coding.svg?v=1796511391864155793"
+    src="./Assets/ai-coding.svg?v=1796598365400562394"
     alt="AI Coding Percentage"
     width="400"
   />
