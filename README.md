@@ -86,7 +86,7 @@ class FahmiAlfayadh(nn.Module):
   <tr>
     <td valign="top">
       <img
-        src="https://github-stats-extended.vercel.app/api?username=Fahmialfayadh&custom_title=My%20Github%20Stats&include_all_commits=true&show_icons=true&hide_rank=False&rank_icon=default&theme=swift&hide_border=true&card_width=400"
+        src="https://github-stats-extended.vercel.app/api?username=Fahmialfayadh&custom_title=My%20Github%20Stats&include_all_commits=true&show_icons=true&hide_rank=True&rank_icon=default&theme=swift&hide_border=true&card_width=400"
         alt="My GitHub Stats"
         width="400"
       />
