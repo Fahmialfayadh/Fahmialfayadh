@@ -9,7 +9,7 @@
 ➡ Focused on building practical and intelligent systems  
 ➡ Currently focusing on Natural Language Processing and Retrieval-Augmented Generation  
 
-**Personal Web:** [fahmialfayadh.site](https://fahmialfayadh.site)
+**Personal Web:** [fahmialfayadh.site](https://fahmialfayadh.my.id)
 
 ---
 
