@@ -92,23 +92,13 @@ class FahmiAlfayadh(nn.Module):
       />
     </td>
     <td valign="top">
-      <img
-        src="https://wakatime.com/share/@d5dc60ca-1de7-4689-9193-5d2c7c5c586a/8fa73f02-e86a-45fb-88c9-dc49cec8a0c8.svg"
-        alt="Top Languages"
-        width="400"
-      />
-    </td>
+        <img
+          src="./Assets/ai-coding.svg?v=1798406207363914857"
+          alt="AI Coding Percentage"
+          width="400"
+        />
   </tr>
 </table>
 
 ---
 
-### AI-Assisted Coding Stats
-
-<p align="center">
-  <img
-    src="./Assets/ai-coding.svg?v=1798406207363914857"
-    alt="AI Coding Percentage"
-    width="400"
-  />
-</p>
